@@ -11,39 +11,35 @@ Last updated: December 11, 2026
 | :--- | :--- |
 | 18.12.2026 | NESTIMS Olymp Cup – Opening |
 | 25.12.2026 | NESTIMS Olymp Cup – Closing |
-| 31.12.2026 | NESTIMS — First Anniversary |
+| 31.12.2026 | NESTIMS – First Anniversary |
 
-## Projects in Development
+## Current Development Focus
 
-| Project | Status | Current focus |
-| :--- | :--- | :--- |
-| Adenex | Architecture / On hold | Architecture design is temporarily paused. |
-| Nesty VA (Voice Assistant) | Integration & testing | Assembling and testing the voice assistant. |
-| Nesty AI | Architecture | Defining the system architecture. |
-| Nesty Bot | Design | Designing the physical robot. |
-| November 2026 | Testing | Testing the 2D game prototype featuring Nesty's journey inside a computer. |
+NESTIMS is concentrating its development plans on five projects.
 
-## Possible Game Updates
+| Project | Direction | Status | Focus |
+| :--- | :--- | :--- | :--- |
+| Checkers | Games | Next project | Russian checkers, computer opponents, Minimax and alpha-beta pruning. |
+| Battleship | Games | Planned | Computer opponents and probabilistic decision-making. |
+| Chess | Games | Long-term plan | A chess engine and future experiments with reinforcement learning. |
+| Adenex | Infotech | Architecture / On hold | Architecture design; retained as a priority project for future development. |
+| Nesty VA (Voice Assistant 2) | Infotech | Integration & testing | Assembling and testing the voice assistant. |
 
-| Project | Proposed improvements |
-| :--- | :--- |
-| Racing Line | Additional levels, different times of day and weather conditions. |
-| Industrial Zero | Additional levels to expand the original single-level game. |
+## Games – Development Order
 
-These improvements are under consideration and are not confirmed releases.
+1. **Checkers**
+2. **Battleship**
+3. **Chess** – after further study of artificial intelligence and reinforcement learning.
 
-## Future Development
-
-Projects and concepts currently being considered:
-
-- **Adenex**
-- **Nesty VA (Voice Assistant 2)** 
-- **Industrial Zero 2**
-- **Racing Line 2**
-- **The One 2**
-- **November 2026**
+No release dates have been confirmed for these projects.
 
 ## NESTIMS Research
 
-Artificial intelligence, machine learning and reinforcement learning (RL) remain important areas of study and research, with a focus on practical experiments and future applications.
+Artificial intelligence (AI), machine learning (ML) and reinforcement learning (RL) remain part of the learning and research programme, supporting the five selected projects.
+
+## Scope
+
+All other new game concepts, sequels and proposed updates are deferred. November 2026, Nesty AI and Nesty Bot are not part of the current development focus. Existing released projects remain available.
+
+Development plans and priorities may change.
 
